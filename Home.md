@@ -59,11 +59,16 @@
 * Offer a unified approach to manage dates, times, and durations.
 2. Temporal Interfaces:
 * Java's Temporal API includes a hierarchy of interfaces(common temporal interfaces): Temporal, TemporalAccessor, TemporalAdjuster, and more.
-* These interfaces provide methods for querying and manipulating temporal information.
+* The Temporal interface represents a moment or a span of time. It provides a set of methods for performing various operations on time and dates, such as addition, subtraction, and comparison. It's a core interface in the java.time package.
 3. TemporalAccessor Interface:
+* TemporalAccessor is an interface that represents objects capable of providing information about time and dates but cannot modify them. It defines methods for querying various aspects of time and date, like retrieving the year, month, or day.
+* Class : LocalDate, LocalTime, ZonedDateTime, 
 4. TemporalAdjuster Interface
-5. TemporalField Interface
-6. TemporalUnit Interface
+* The TemporalAdjuster interface allows you to adjust temporal objects, such as LocalDate or LocalDateTime, by adding or subtracting time units or modifying specific fields like the day of the week. By implementing this interface, you can create custom adjustments for date and time objects.
+
+5. TemporalAmount Interface:
+* TemporalAmount represents an amount of time, which can be added or subtracted from a Temporal object. It's often used for operations that involve durations or periods. Common implementations include Duration and Period, representing time in seconds and years/months/days, respectively.
+6. TemporalField Interface
 7. ChronoLocalDate and ChronoLocalDateTime
 8. Duration and Period Classes
 9. ZoneId and ZonedDateTime
